@@ -1,7 +1,7 @@
 {
   "name": "adssassin-chatgpt-ads",
   "displayName": "ChatGPT Ads by Adssassin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan, build and run ads in ChatGPT conversations from Claude, through your own ChatGPT (OpenAI) ad account: research your business once, write and preview chat-card ads, design on-brand images, build campaigns with specific locations and context hints, and check performance and delivery. Every change is previewed for your approval. Bundles the Adssassin ChatGPT Ads MCP and the skills that drive it. Made by Adssassin; not affiliated with or endorsed by OpenAI.",
   "author": {
     "name": "Renew Enterprises LLC (Adssassin)",

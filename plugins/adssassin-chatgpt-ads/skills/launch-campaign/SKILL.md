@@ -19,9 +19,11 @@ time.
 5. Plan one ad group per buyer segment or use case. For each, write 10-40 context
    hints from that segment's real conversation moments, in their words (at least 5).
 6. Write 2-3 ad versions per ad group (the ad-copywriter skill), check them with
-   `check_ad_copy`, and get images ready (the ad-images skill).
-7. `show_ad_preview` so the user sees the cards in square and landscape placements and
-   picks or edits.
+   `check_ad_copy`, and design the images (the ad-images skill): a designed graphic
+   for every ad, not just a photo from the site.
+7. `show_ad_preview` for each ad group, with its `ad_group` name and `context_hints`, so
+   the user sees the cards in square and landscape placements and the conversations they
+   target, and picks or edits.
 8. `build_chatgpt_campaign` without confirm: it returns a preview of the whole campaign,
    built paused. Show it, get the user's approval, then call again with `confirm=true`.
 9. `get_delivery_diagnosis` on the new campaign. When the user says go, launch it with

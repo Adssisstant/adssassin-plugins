@@ -20,7 +20,8 @@ Copy comes from the business's own research, not generic templates.
      the business can't back up.
 4. Write 2-3 versions with different angles (the outcome, the proof, the objection).
 5. `check_ad_copy` on every version and fix anything it flags.
-6. `show_ad_preview` so the user sees them as chat cards and picks.
+6. `show_ad_preview` with the ad group's `context_hints` so the user sees them as chat
+   cards, next to the conversations they target, and picks.
 7. To add a version to a live ad group, `create_chatgpt_ad`; to change an ad,
    `update_chatgpt_ad`. Both preview first and apply with `confirm=true` after the
    user approves.
