@@ -185,8 +185,8 @@ Pair it with the connector listing once both are in. Bump `version` in
 - **"Advertising vehicle" rule.** The policy excludes software that "serves
   advertisements, sponsored content, paid product placements, or exists primarily
   as an advertising or promotional vehicle". This app serves no ads in Claude; it
-  manages the advertiser's own campaigns on ChatGPT. Ad platform connectors are
-  already in the directory, so this reading should hold, but a reviewer could ask.
+  manages the advertiser's own campaigns on ChatGPT. That should keep it outside the
+  rule, but a reviewer could ask, so say it plainly in the submission.
 - **The name.** "ChatGPT" is OpenAI's trademark. The policy's only trademark
   rule is no IP infringement, and the name says "by Adssassin" with a
   not-affiliated line, but a reviewer could still raise it.
