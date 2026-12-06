@@ -1,6 +1,6 @@
 {
   "name": "adssassin",
-  "description": "Adssassin — Google Ads workflows and the hosted MCP, for your own AI.",
+  "description": "Adssassin: Google Ads and ChatGPT Ads workflows and the hosted MCP servers, for your own AI.",
   "owner": {
     "name": "Renew Enterprises LLC (Adssassin)",
     "url": "https://adssassin.ai"
@@ -10,6 +10,11 @@
       "name": "adssassin-google-ads",
       "source": "./plugins/adssassin-google-ads",
       "description": "Google Ads audits, wasted-spend sweeps, campaign builds, and ad copy through the Adssassin MCP — in your own AI."
+    },
+    {
+      "name": "adssassin-chatgpt-ads",
+      "source": "./plugins/adssassin-chatgpt-ads",
+      "description": "Plan, build and run ChatGPT ads through your own ChatGPT (OpenAI) ad account: research, ad copy, on-brand images, campaign builds, performance and delivery fixes, every change previewed for approval."
     }
   ]
 }

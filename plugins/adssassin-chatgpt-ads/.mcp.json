@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "adssassin-chatgpt-ads": {
+      "type": "http",
+      "url": "https://chatgpt.adssassin.ai/claude/mcp"
+    }
+  }
+}

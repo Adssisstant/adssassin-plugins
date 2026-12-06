@@ -1,0 +1,33 @@
+---
+name: launch-campaign
+description: Plan and build a complete ChatGPT ads campaign (campaign, ad groups, context hints, ads and images) from the business's saved research, previewed and built paused. Use when someone wants to advertise a business, product or offer on ChatGPT, launch a new ChatGPT campaign, or reach people asking ChatGPT about what they sell.
+---
+
+# Launch a ChatGPT ads campaign
+
+Work through the app's tools against the user's own ad account. Ask one question at a
+time.
+
+1. `connect_chatgpt_ads` to confirm the account. Stop and help them connect if needed.
+2. `get_business_profile` for the site. If there's none, follow the get-started skill
+   to research and save it first. Everything below uses the profile: its buyer
+   segments, the questions they ask ChatGPT, proof, countries and brand guide.
+3. `get_chatgpt_ads_playbook` with topics `overview`, `copy`, `context_hints` and
+   `targeting` before writing anything.
+4. Ask for the budget (daily or lifetime, in the account currency) and confirm the
+   countries from the profile.
+5. Plan one ad group per buyer segment or use case. For each, write 10-40 context
+   hints from that segment's real conversation moments, in their words (at least 5).
+6. Write 2-3 ad versions per ad group (the ad-copywriter skill), check them with
+   `check_ad_copy`, and get images ready (the ad-images skill).
+7. `show_ad_preview` so the user sees the cards in square and landscape placements and
+   picks or edits.
+8. `build_chatgpt_campaign` without confirm: it returns a preview of the whole campaign,
+   built paused. Show it, get the user's approval, then call again with `confirm=true`.
+9. `get_delivery_diagnosis` on the new campaign. When the user says go, launch it with
+   `set_status` (preview first, then `confirm=true`).
+10. Suggest checking back in a few days with the performance-review skill, and setting
+    up conversion tracking if the profile's main action isn't tracked yet.
+
+Keep targeting specific: the profile's countries unless the user names others, and no
+ad group without context hints.
