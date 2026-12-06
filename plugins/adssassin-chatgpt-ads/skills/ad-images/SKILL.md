@@ -13,14 +13,14 @@ file. The square is designed first; the tools build the landscape version around
 2. Design the image. Do this by default, without waiting to be asked:
    - Look at the business's own images first: `inspect_ad_images` on the image
      candidates from the profile or the site, to see what each shows.
-   - Design the square SVG (1080 x 1080) as the full ad in one centred column: the
-     logo, a large headline and the visual (the product photo or screenshot as the
-     hero), in the brand colours and fonts. Square placements show exactly this.
-   - Add the text panel, `side_svg` (840 x 1080): one big supporting line that isn't
-     the headline (the proof, the offer or the next step), on the brand's
-     background, with no second logo. Call `render_ad_graphic` with both: landscape
-     placements show the panel on the left and the square on the right. Pass its
-     `image_crop` on to `show_ad_preview` and `build_chatgpt_campaign`.
+   - Design the square SVG (1080 x 1080) first, as the full ad in one centred column:
+     the logo, a large headline and the visual (the product photo or screenshot as
+     the hero), in the brand colours and fonts. Square placements show exactly this.
+   - Then design the 16:9 sides: `wings_svg` (1920 x 1080, its middle 1080 covered by
+     the square) continues the square's design outwards, with the same background,
+     gradient or pattern, shapes and accents, or product imagery lining up with the
+     square's edges. Call `render_ad_graphic` with both. A plain fill (`wings` blur or
+     a colour) only when the user asks for it.
    - The logo is the brand's real logo file (`brand.logo_url` from the profile, placed
      with `<image href>`). Never type the brand name as a stand-in. If there's no logo
      file or it won't load, look on the site; if you still can't get it, stop and ask
