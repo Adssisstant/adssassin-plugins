@@ -20,3 +20,7 @@ description: Set up conversion tracking for ChatGPT ads (the pixel or Conversion
 
 Every step that creates or changes something shows a preview first and applies with
 `confirm=true` after the user approves.
+
+Make every change through the Adssassin tools, never by operating Ads Manager
+(ads.openai.com) in the user's browser or with computer use. If a tool returns an error,
+show the user the exact error and stop: don't apply the change some other way.

@@ -52,3 +52,5 @@ Starter prompts:
   5 context hints. The tools refuse anything thinner.
 - Amounts are in the account's currency (50 means 50.00); the tools convert them.
 - New campaigns are built paused. Nothing goes live until the user says so.
+- Every change goes through these tools, never through Ads Manager in the browser or computer
+  use. If a tool errors, show the user the error and stop.

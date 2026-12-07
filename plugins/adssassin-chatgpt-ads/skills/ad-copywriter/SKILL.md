@@ -28,3 +28,7 @@ Copy comes from the business's own research, not generic templates.
 
 Context hints are not keywords: write them as the topics and questions the buyer would
 bring to ChatGPT, 10-40 per ad group, and add them with `update_chatgpt_ad_group`.
+
+Make every change through the Adssassin tools, never by operating Ads Manager
+(ads.openai.com) in the user's browser or with computer use. If a tool returns an error,
+show the user the exact error and stop: don't apply the change some other way.

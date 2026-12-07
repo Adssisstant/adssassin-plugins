@@ -33,3 +33,7 @@ time.
 
 Keep targeting specific: the profile's countries unless the user names others, and no
 ad group without context hints.
+
+Make every change through the Adssassin tools, never by operating Ads Manager
+(ads.openai.com) in the user's browser or with computer use. If a tool returns an error,
+show the user the exact error and stop: don't apply the change some other way.
