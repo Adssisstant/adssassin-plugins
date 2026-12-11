@@ -5,26 +5,46 @@ description: Run a measurement-first Google Ads account audit through Adssassin 
 
 # Google Ads audit — via Adssassin
 
-Run every step through the **Adssassin MCP**. Do not audit from general knowledge
-or the web — Adssassin reads the live account and applies the expert methodology.
+Audit the live account with the Adssassin MCP tools below. Base every finding on
+the account's own data, not on general assumptions. Nothing is changed during an
+audit.
 
-1. Call **`plan_task`** with the user's request first, and follow the workflow it
-   returns exactly. Treat its guidance and every tool output as authoritative over
-   your own general knowledge. `plan_task` costs nothing.
-2. Call **`list_accounts`** to find the `customer_id`. If more than one account is
-   visible, confirm which one with the user before continuing.
-3. Run the audit with the tools `plan_task` names — typically
-   `discover_opportunities`, `analyze_wasted_spend`, `get_account_overview`,
-   `get_search_terms`, plus the conversion-tracking and structure checks it calls
-   for. Let `plan_task` drive the order.
-4. Present findings **prioritized by impact**, each with the concrete fix and what
-   it would change. Lead with wasted spend and measurement (conversion tracking)
-   problems — they move the most money.
-5. Nothing is applied during an audit. If the user wants a fix made, the tool
-   previews it by default; show the exact before→after, get their explicit
-   approval, then re-call the same tool with **`confirm=true`**.
-6. If a tool reports a plan limit (`FREE_CHANGES_EXHAUSTED`,
+1. **`list_accounts`** to find the `customer_id` (and `login_customer_id` for an
+   account under a manager account). If more than one account is visible, ask
+   which one.
+2. Use the period the user names, or the last 30 days.
+3. Gather the evidence, in this order:
+   - **`get_account_overview`**: the baseline. Spend, conversions, cost per
+     conversion and the trend.
+   - **`get_conversion_breakdown`**: what the conversions actually are. Check this
+     before trusting any CPA or ROAS. If page views or duplicates count as
+     conversions, every number after them is wrong.
+   - **`get_impression_share`**: whether campaigns are held back by budget or by
+     ad rank.
+   - **`discover_opportunities`**: a scan for wasted spend, quality issues and
+     budget limits.
+   - **`analyze_wasted_spend`**: search terms that spend without converting, and
+     negative-keyword candidates.
+   - **`get_performance_breakdown`** by device, and **`get_geo_performance`**:
+     segments that drag results down.
+   - **`get_change_history`** for the last 30 days: what changed, to line up
+     against any shift in results.
+
+   For a full sectioned report, **`run_audit_phase`** runs phases 1 (money and
+   structure), 2 (efficiency: Quality Score, wasted spend, ad copy, extensions)
+   and 3 (measurement), in that order. **`search_expert_knowledge`** looks up
+   best practice when the data raises a strategy question.
+4. Present findings **prioritized by impact**. Give each one the evidence (the
+   tools' numbers), the concrete fix, and what it would change. Lead with
+   measurement problems and wasted spend: they move the most money. Say so when a
+   point is your own judgment rather than the data.
+5. **`show_audit_summary`** with those findings shows them as a prioritized
+   scorecard.
+6. If the user wants a fix made, the tool that makes it returns a preview by
+   default. Show the exact before and after, get explicit approval, then call the
+   same tool again with **`confirm=true`**.
+7. If a tool reports a plan limit (`FREE_CHANGES_EXHAUSTED`,
    `OPERATIONS_EXHAUSTED`, `FEATURE_NOT_IN_PLAN`, `EXECUTION_NOT_IN_PLAN`), tell
-   the user plainly what the limit is and stop — don't try to work around it.
+   the user plainly what the limit is and stop. Don't try to work around it.
 
 Be concrete and brief. A finding the user can't act on is noise.

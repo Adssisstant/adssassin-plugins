@@ -39,8 +39,11 @@ claude plugin validate ./plugins/adssassin-chatgpt-ads
 claude plugin validate ./
 ```
 
-The skills are the same as the ChatGPT version (adssassin-google-ads-mcp repo,
-`openai-plugin/skills`), except that images are designed and rendered with
-`render_ad_graphic` (the Claude endpoint has no `generate_ad_image`). Keep the two in step.
+The skills follow the ChatGPT version (adssassin-google-ads-mcp repo,
+`openai-plugin/skills`), with two differences: images are designed and rendered with
+`render_ad_graphic` (the Claude endpoint has no `generate_ad_image`), and the copy,
+context-hint, targeting and image rules are written into the skills instead of read
+from `get_chatgpt_ads_playbook`, so what each skill does is fixed in the plugin itself.
+Keep the two in step.
 
 Privacy: https://chatgpt.adssassin.ai/privacy · Support: support@adssassin.ai

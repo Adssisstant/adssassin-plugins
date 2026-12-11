@@ -12,10 +12,16 @@ time.
 2. `get_business_profile` for the site. If there's none, follow the get-started skill
    to research and save it first. Everything below uses the profile: its buyer
    segments, the questions they ask ChatGPT, proof, countries and brand guide.
-3. `get_chatgpt_ads_playbook` with topics `overview`, `copy`, `context_hints` and
-   `targeting` before writing anything.
-4. Ask for the budget (daily or lifetime, in the account currency) and confirm the
-   countries from the profile.
+3. Confirm the targeting: the profile's countries (or regions, found with
+   `search_locations`) unless the user names others. Every campaign needs specific
+   locations; the tools refuse "all locations". Platforms only if the user wants to
+   limit them. If they have a customer list, excluding existing customers from a
+   prospecting campaign is the usual use of custom audiences.
+4. Ask for the budget, daily or lifetime, in the account currency. With no history, a
+   common start is the clicks objective, a daily budget they're comfortable spending
+   while it learns (often 30-100 a day), and maximize clicks; or a fixed bid near their
+   Google Ads cost per click for the same offer. Choose the conversions objective only
+   when a standard conversion event is active.
 5. Plan one ad group per buyer segment or use case. For each, write 10-40 context
    hints from that segment's real conversation moments, in their words (at least 5).
 6. Write 2-3 ad versions per ad group (the ad-copywriter skill), check them with
