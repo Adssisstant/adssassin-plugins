@@ -1,5 +1,5 @@
 ---
-name: performance-review
+name: Performance Review
 description: Review how a Google Ads account performed this week or month against the period before, explain what changed and why, and list the next actions. Use when someone asks how their Google Ads did, why cost per conversion, CPA, ROAS, spend or conversions went up or down, wants a weekly or monthly check-in, or asks what to look at this week. Requires the Adssassin MCP connected.
 ---
 

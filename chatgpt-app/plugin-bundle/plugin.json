@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "adssassin-google-ads",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "description": "Google Ads agent for advertisers and agencies: audit accounts, find wasted spend and negative keywords, research keywords, build campaigns and adjust budgets and bids in your own Google Ads accounts, with every change previewed and applied only after you confirm.",
   "author": {
     "name": "Adssassin AI",
