@@ -1,5 +1,5 @@
 ---
-name: google-ads
+name: Google Ads
 description: Connect a Google Ads account and run your first audit with Adssassin. Use when someone first installs the plugin, asks how to get started, or asks what Adssassin can do.
 ---
 
