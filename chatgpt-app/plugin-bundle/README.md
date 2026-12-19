@@ -7,6 +7,13 @@ in this folder (not the folder itself), leaving out this README:
 cd chatgpt-app/plugin-bundle && zip -r -X ../adssassin-plugin-submission.zip plugin.json mcp.json skills assets
 ```
 
+v1.0.11: listing copy and one new skill. Example prompts in the long description, a line naming the built-in skills,
+25 keywords in the words people search with, and a performance-review skill (weekly or monthly review of what changed
+and why, read-only tools). See ../update-1.0.11.md.
+v1.0.10: skill names in SKILL.md set to their display names (uploaded from the dashboard). See ../update-1.0.10.md.
+v1.0.9: names only. Name "Google Ads by Adssassin AI", subtitle "Manage & Analyze Google Ads", description opens
+"Google Ads by Adssassin AI connects your Google Ads accounts to your AI assistant"; skill display names in each
+skill's `agents/openai.yaml`, and get-started renamed to google-ads (shown as "Google Ads"). See ../update-1.0.9.md.
 v1.0.8: subtitle "AI Audit & Fix Google Ads"; description opens "…is an AI agent for Google Ads"; in-chat cards
 (server side, MCP_UI_CARDS=on) with review test cases for the three card tools;
 `homepage` is the documentation page (https://adssassin.ai/docs) and `supportURL` the support page

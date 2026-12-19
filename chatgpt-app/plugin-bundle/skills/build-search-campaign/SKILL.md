@@ -1,5 +1,5 @@
 ---
-name: build-search-campaign
+name: Build Search Campaign
 description: Build a new Google Ads Search campaign end-to-end through Adssassin — research the business, pick keywords, structure ad groups, write ads, set budget and bidding — created paused for approval. Use when someone wants to launch, create, or set up a new Google Ads search campaign, or build out a new offer. Requires the Adssassin MCP connected.
 ---
 

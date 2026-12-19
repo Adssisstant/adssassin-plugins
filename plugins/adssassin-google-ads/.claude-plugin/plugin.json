@@ -1,7 +1,7 @@
 {
   "name": "adssassin-google-ads",
   "displayName": "Adssassin AI for Google Ads",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Audit, report on and manage your Google Ads campaigns through Adssassin: audits, wasted-spend sweeps, campaign builds and ad copy, with every change previewed for your approval. Bundles the Adssassin MCP and the skills that drive it. Not affiliated with Google.",
   "author": {
     "name": "Renew Enterprises LLC (Adssassin)",
