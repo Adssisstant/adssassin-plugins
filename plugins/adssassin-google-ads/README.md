@@ -1,43 +1,27 @@
-# Adssassin Google Ads — Claude plugin
+# Adssassin AI for Google Ads
 
-Bundles the **Adssassin MCP** (`https://mcp.adssassin.ai/mcp`) and the skills that
-drive it, so one install gives a Claude client the connection **and** the
-workflows. Each skill carries its own step-by-step workflow and runs it with the
-MCP's tools: it previews every change, applies it only with `confirm=true` after
-approval, and states any plan limit plainly.
+Audit, report on and manage your Google Ads campaigns from Claude through Adssassin.
+The plugin bundles the Adssassin Google Ads connector and the skills that drive it.
+Every change is shown as a preview first and only applied after you approve it, and
+any plan limit is stated plainly. Not affiliated with Google.
 
-## What's inside
-- `.claude-plugin/plugin.json` — plugin manifest.
-- `.mcp.json` — the Adssassin MCP server (remote, Streamable HTTP, OAuth).
-- `skills/` — `google-ads-audit`, `wasted-spend-sweep`, `build-search-campaign`,
-  `rsa-copywriter`. Standard `SKILL.md`, so they also work dropped into any
-  skills directory on their own.
+## Skills
 
-## Install (Claude Code)
-```
-/plugin marketplace add Adssisstant/adssassin-plugins
-/plugin install adssassin-google-ads@adssassin
-```
-(`adssassin-google-ads` is the plugin name; `adssassin` is the marketplace name
-from `.claude-plugin/marketplace.json`.)
+- google-ads-audit: a measurement-first account audit.
+- wasted-spend-sweep: wasted spend, and negative keywords from the account's own
+  search terms.
+- build-search-campaign: a new Search campaign, from research to a paused build.
+- rsa-copywriter: responsive search ad headlines and descriptions.
 
-Then connect: the MCP prompts an OAuth sign-in on first use (run `/mcp` if it
-doesn't) — then open your Adssassin `/connect` link to authorize your Google Ads
-account.
+## Getting started
 
-## Before publishing — validate
-```
-claude plugin validate ./plugins/adssassin-google-ads
-claude plugin validate ./            # the marketplace
-```
-Test the MCP connection on a personal machine first:
-```
-claude mcp add --transport http adssassin https://mcp.adssassin.ai/mcp
-```
+On first use, sign in to your Adssassin account. Then ask Claude "Which Google Ads
+accounts can you see?" and follow the link it gives you to connect your Google Ads
+account in Adssassin. Nothing secret is ever asked for or shown in the chat.
 
-Full setup, tool list, approvals and plan limits: https://adssassin.ai/docs
+Then ask it to work on your Google Ads: "audit account 123-456-7890", "find wasted
+spend and add negatives", or "write search ads for my landing page."
 
-## First run
-Ask it to work on your Google Ads — "audit account 123-456-7890", "find wasted
-spend and add negatives", or "write search ads for my landing page." The skill
-takes over from there.
+Full setup, tools, approvals and plan limits: https://adssassin.ai/docs
+
+Support: support@adssassin.ai

@@ -3,10 +3,10 @@ name: rsa-copywriter
 description: Write high-converting Google responsive search ads (headlines and descriptions) for a business through Adssassin, grounded in its real offerings, then add them to an ad group on approval. Use when someone wants Google Ads copy, RSAs, headlines, or descriptions, or gives a business URL and asks for search ads. Requires the Adssassin MCP connected.
 ---
 
-# RSA copywriter — via Adssassin
+# RSA copywriter through Adssassin
 
 Ground the copy in the real business and the live account, through the Adssassin
-MCP tools below — not generic templates.
+MCP tools below, not generic templates.
 
 1. **`research_brand`** on the business URL: offerings, pricing, proof points and
    positioning.

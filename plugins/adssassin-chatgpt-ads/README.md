@@ -1,4 +1,4 @@
-# ChatGPT Ads by Adssassin: Claude plugin
+# ChatGPT Ads by Adssassin
 
 Plan, build and run ads that appear in ChatGPT conversations, through your own
 ChatGPT (OpenAI) ad account, from Claude. The plugin bundles the Adssassin ChatGPT Ads
