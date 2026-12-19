@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Connect a ChatGPT ad account and set up the business profile that every campaign uses. Use when someone first installs the app, asks how to get started with ChatGPT ads, asks what this app can do, or wants to advertise their business on ChatGPT for the first time.
+description: Connect a ChatGPT ad account and set up the business profile that every campaign uses. Use when someone is new to the app, asks how to get started with ChatGPT ads, asks what this app can do, or wants to advertise their business on ChatGPT for the first time.
 ---
 
 # Getting started with ChatGPT Ads by Adssassin
@@ -12,7 +12,7 @@ applied only after the user approves it.
 ## 1. Check the connection
 
 Call `connect_chatgpt_ads`. It shows which ad account is connected, or a link to
-connect one on Adssassin's secure page. If the user pastes an API key into the chat,
+connect one on Adssassin's secure page. If the user pastes anything secret into the chat,
 don't use or repeat it: point them to that page.
 
 ## 2. Set up the business profile (once)

@@ -22,9 +22,9 @@ file. The square is designed first; the tools build the landscape version around
      square's edges. Call `render_ad_graphic` with both. A plain fill (`wings` blur or
      a colour) only when the user asks for it.
    - The logo is the brand's real logo file (`brand.logo_url` from the profile, placed
-     with `<image href>`). Never type the brand name as a stand-in. If there's no logo
+     as an image element in the SVG). Never type the brand name as a stand-in. If there's no logo
      file or it won't load, look on the site; if you still can't get it, stop and ask
-     the user for a link to their logo before designing, and save it in the brand
+     the user for their logo file before designing, and save it in the brand
      guide (`save_business_profile`, `brand.logo_url`).
    - Use a site photo as is, without a design, only when the user asks for it. An
      image the user attached goes in with `upload_ad_image`.
