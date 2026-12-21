@@ -25,6 +25,4 @@ description: Review how ChatGPT ads are performing (spend, clicks, CTR, conversi
 Base every point on the account's numbers. Small numbers (a few clicks) are noise:
 say when there isn't enough data yet to judge.
 
-Make every change through the Adssassin tools, never by operating Ads Manager in the
-user's browser. If a tool returns an error, show the user the exact error and stop:
-don't apply the change some other way.
+If a tool returns an error, show the user the exact error.

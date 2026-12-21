@@ -9,7 +9,7 @@
     {
       "name": "adssassin-google-ads",
       "source": "./plugins/adssassin-google-ads",
-      "description": "Google Ads audits, wasted-spend sweeps, campaign builds, and ad copy through the Adssassin MCP — in your own AI."
+      "description": "Google Ads audits, wasted-spend sweeps, campaign builds, and ad copy through the Adssassin MCP, in your own AI."
     },
     {
       "name": "adssassin-chatgpt-ads",
