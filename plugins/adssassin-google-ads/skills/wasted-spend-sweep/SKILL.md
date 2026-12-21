@@ -3,7 +3,7 @@ name: wasted-spend-sweep
 description: Find wasted Google Ads spend and mine negative keywords from the account's own search terms through Adssassin, then apply the negatives the user approves. Use when someone wants to cut wasted spend, clean up search terms, add negative keywords, or stop paying for irrelevant clicks. Requires the Adssassin MCP connected.
 ---
 
-# Wasted-spend sweep — via Adssassin
+# Wasted-spend sweep with Adssassin
 
 Work against the live account with the Adssassin MCP tools below.
 
@@ -28,4 +28,4 @@ Work against the live account with the Adssassin MCP tools below.
    `OPERATIONS_EXHAUSTED`, `FEATURE_NOT_IN_PLAN`, `EXECUTION_NOT_IN_PLAN`), tell
    the user plainly what the limit is and stop.
 
-Only mine negatives from the account's own search-term data — never invent terms.
+Only mine negatives from the account's own search-term data, never invent terms.

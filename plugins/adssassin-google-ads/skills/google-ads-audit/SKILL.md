@@ -1,9 +1,9 @@
 ---
 name: google-ads-audit
-description: Run a measurement-first Google Ads account audit through Adssassin — wasted spend, conversion tracking, account structure, Quality Score, and a prioritized fix list. Use when someone wants to audit, review, diagnose, or "look at" a Google Ads account, asks why an account is underperforming, or wants to find wasted budget. Requires the Adssassin MCP connected.
+description: Run a measurement-first Google Ads account audit through Adssassin: wasted spend, conversion tracking, account structure, Quality Score, and a prioritized fix list. Use when someone wants to audit, review, diagnose, or "look at" a Google Ads account, asks why an account is underperforming, or wants to find wasted budget. Requires the Adssassin MCP connected.
 ---
 
-# Google Ads audit — via Adssassin
+# Google Ads audit with Adssassin
 
 Audit the live account with the Adssassin MCP tools below. Base every finding on
 the account's own data, not on general assumptions. Nothing is changed during an
